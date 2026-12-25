@@ -1,0 +1,21 @@
+{
+  "name": "NovaSpace.XR",
+  "rootNamespace": "NovaSpace.XR",
+  "references": [
+    "NovaSpace.Core",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARCore",
+    "Unity.XR.Management",
+    "Unity.XR.CoreUtils",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

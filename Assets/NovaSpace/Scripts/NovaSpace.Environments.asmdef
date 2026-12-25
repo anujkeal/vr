@@ -1,0 +1,17 @@
+{
+  "name": "NovaSpace.Environments",
+  "rootNamespace": "NovaSpace.Environments",
+  "references": [
+    "NovaSpace.Core",
+    "NovaSpace.XR"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

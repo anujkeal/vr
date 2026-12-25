@@ -1,0 +1,19 @@
+{
+  "name": "NovaSpace.Apps",
+  "rootNamespace": "NovaSpace.Apps",
+  "references": [
+    "NovaSpace.Core",
+    "NovaSpace.XR",
+    "NovaSpace.UI",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
